@@ -7,6 +7,32 @@
         <script src="script.js" defer></script>
     </head>
     <body>
-        <h1>NetCalc</h1>
+        <header class="top">
+            <h1>NetCalc</h1>
+            <button id="theme-toggle" type="button">Light</button>
+        </header>
+
+        <main class="wrap">
+            <section id="unit" class="box">
+                <h2>Unit converter</h2>
+                <div class="row">
+                    <input id="unit-val" type="number" min="0" step="any" value="100">
+                    <select id="unit-from">
+                        <option value="bps">bps</option>
+                        <option value="kbps">kbps</option>
+                        <option value="Mbps" selected>Mbps</option>
+                        <option value="Gbps">Gbps</option>
+                        <option value="Bps">B/s</option>
+                        <option value="KBps">KB/s</option>
+                        <option value="MBps">MB/s</option>
+                        <option value="GBps">GB/s</option>
+                        <option value="KiBps">KiB/s</option>
+                        <option value="MiBps">MiB/s</option>
+                        <option value="GiBps">GiB/s</option>
+                    </select>
+                </div>
+                <div id="unit-out" class="out"></div>
+            </section>
+        </main>
     </body>
 </html>
