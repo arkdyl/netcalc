@@ -14,3 +14,35 @@ h1 {
     margin: 0 0 16px;
     font-size: 24px;
 }
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.top h1 {
+    margin: 0;
+}
+
+.wrap {
+    max-width: 720px;
+}
+
+.box {
+    background: #161920;
+    border: 1px solid #272c37;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.box h2 {
+    margin: 0 0 12px;
+    font-size: 16px;
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+}
