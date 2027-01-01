@@ -46,3 +46,21 @@ h1 {
     display: flex;
     gap: 8px;
 }
+
+input, select, button {
+    background: #0f1115;
+    color: #e6e9ef;
+    border: 1px solid #272c37;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.out {
+    font-family: ui-monospace, SFMono-Regular, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+}
